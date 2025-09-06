@@ -1,7 +1,7 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { PrismaService } from '../global/prisma/prisma.service';
 import { CONFIGS } from 'src/configs';
-import ms from 'ms';
+import * as ms from 'ms';
 import { UserRole } from 'generated/prisma';
 import { AuthUtilService } from './auth.util.service';
 import { generateRandomString } from '../global/util/text';

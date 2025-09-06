@@ -19,10 +19,6 @@ export class AuthRegisterDto {
   @IsNotEmpty()
   username: string;
 
-  @IsBoolean()
-  @IsNotEmpty()
-  acceptedTermsOfUse: boolean;
-
   @IsString()
   @IsNotEmpty()
   @Length(6)
