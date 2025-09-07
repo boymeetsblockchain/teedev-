@@ -40,3 +40,36 @@ This is a **NestJS backend project** using:
 ```bash
 # install dependencies
 $ npm install
+<h2>📦 Database Setup</h2>
+
+<p><b>Start MySQL with Docker:</b></p>
+<pre><code>$ docker-compose up -d
+</code></pre>
+
+<p><b>Run Prisma migrations:</b></p>
+<pre><code>$ npx prisma migrate dev --name init
+</code></pre>
+
+<p><b>(Optional) Open Prisma Studio:</b></p>
+<pre><code>$ npx prisma studio
+</code></pre>
+
+<h2>⚙️ Environment Variables</h2>
+
+<p>Create a <code>.env</code> file in the project root:</p>
+<pre><code>DATABASE_URL="mysql://user:password@localhost:3306/dbname"
+JWT_SECRET="your_secret_key"
+PORT=3000
+</code></pre>
+
+<h2>🚀 Running the app</h2>
+
+<pre><code># development
+$ npm run start
+
+# watch mode
+$ npm run start:dev
+
+# production mode
+$ npm run start:prod
+</code></pre>
