@@ -14,32 +14,6 @@
 <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
 </p>
 
----
-
-## 📌 Description
-
-This is a **NestJS backend project** using:
-
-- **Prisma ORM** with **MySQL**
-- **Docker Compose** for local MySQL simulation
-- **JWT authentication**
-- **Class Validators & Pipes** for validation and type checking
-- **Postman** for API documentation  
-  👉 [API Documentation](https://documenter.getpostman.com/view/23680061/2sB3Hkr16x)
-
----
-
-## ⚙️ Project Setup
-
-### Prerequisites
-- [Node.js](https://nodejs.org/) v18+
-- [Docker](https://www.docker.com/) & [Docker Compose](https://docs.docker.com/compose/)
-- [Prisma](https://www.prisma.io/) CLI (`npm i -g prisma`)
-
-### Installation
-```bash
-# install dependencies
-$ npm install
 <h2>📦 Database Setup</h2>
 
 <p><b>Start MySQL with Docker:</b></p>
@@ -73,3 +47,31 @@ $ npm run start:dev
 # production mode
 $ npm run start:prod
 </code></pre>
+
+
+---
+
+## 📌 Description
+
+This is a **NestJS backend project** using:
+
+- **Prisma ORM** with **MySQL**
+- **Docker Compose** for local MySQL simulation
+- **JWT authentication**
+- **Class Validators & Pipes** for validation and type checking
+- **Postman** for API documentation  
+  👉 [API Documentation](https://documenter.getpostman.com/view/23680061/2sB3Hkr16x)
+
+---
+
+## ⚙️ Project Setup
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) v18+
+- [Docker](https://www.docker.com/) & [Docker Compose](https://docs.docker.com/compose/)
+- [Prisma](https://www.prisma.io/) CLI (`npm i -g prisma`)
+
+### Installation
+```bash
+# install dependencies
+$ npm install
